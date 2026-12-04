@@ -1,0 +1,1904 @@
+{
+  "generated_at": "2026-12-04T07:22:51+01:00",
+  "scan_window_hours": 30,
+  "sources": {
+    "jobindex": {
+      "status": "partial",
+      "pages_ok": 8,
+      "raw_results": 135,
+      "unique_results": 123,
+      "errors": [
+        "klima p1: HTTPError: 429 Client Error: Too Many Requests for url: https://www.jobindex.dk/jobsoegning?q=klima&page=1&jobage=3&sort=date",
+        "klima p2: HTTPError: 429 Client Error: Too Many Requests for url: https://www.jobindex.dk/jobsoegning?q=klima&page=2&jobage=3&sort=date",
+        "climate p2: HTTPError: 429 Client Error: Too Many Requests for url: https://www.jobindex.dk/jobsoegning?q=climate&page=2&jobage=3&sort=date",
+        "ESG p2: HTTPError: 429 Client Error: Too Many Requests for url: https://www.jobindex.dk/jobsoegning?q=ESG&page=2&jobage=3&sort=date",
+        "cirkulær p2: HTTPError: 429 Client Error: Too Many Requests for url: https://www.jobindex.dk/jobsoegning?q=cirkul%C3%A6r&page=2&jobage=3&sort=date",
+        "decarbonisation p1: HTTPError: 429 Client Error: Too Many Requests for url: https://www.jobindex.dk/jobsoegning?q=decarbonisation&page=1&jobage=3&sort=date",
+        "decarbonisation p2: HTTPError: 429 Client Error: Too Many Requests for url: https://www.jobindex.dk/jobsoegning?q=decarbonisation&page=2&jobage=3&sort=date"
+      ]
+    },
+    "linkedin": {
+      "status": "ok",
+      "queries_ok": 8,
+      "raw_results": 150,
+      "unique_results": 71,
+      "errors": []
+    }
+  },
+  "counts": {
+    "raw_unique_jobs_seen_this_run": 194,
+    "new_jobs": 119
+  },
+  "controls": {
+    "expected_linkedin_job_ids": [],
+    "found_linkedin_job_ids": [],
+    "missing_linkedin_job_ids": []
+  },
+  "new_jobs": [
+    {
+      "source": "linkedin",
+      "source_id": "4497375231",
+      "title": "Tesla Support Advisor - Danish speaking",
+      "company": "Tesla",
+      "location": "Køge, Region Zealand, Denmark",
+      "posted_at": "2026-12-04",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497375231",
+      "search_queries": [
+        "LCA",
+        "circularity",
+        "decarbonisation"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14136224",
+      "title": "Terapeutfaglig konsulent i SOL - Boligteamet",
+      "company": "Aarhus Kommune",
+      "location": "8260 Viby J",
+      "posted_at": "2026-12-04",
+      "deadline": "2026-12-30",
+      "url": "https://www.jobindex.dk/jobannonce/r14136224",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495767803",
+      "title": "Senior Manager - Utility & EHS",
+      "company": "Novo Nordisk",
+      "location": "Kalundborg, Region Zealand, Denmark",
+      "posted_at": "2026-12-04",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495767803",
+      "search_queries": [
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498236110",
+      "title": "Senior Engineer II (Information Security)",
+      "company": "Monta",
+      "location": "Copenhagen Municipality, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-04",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498236110",
+      "search_queries": [
+        "ESG",
+        "LCA",
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497395018",
+      "title": "Regulatory Product Surveillance Specialist",
+      "company": "ReSound",
+      "location": "Ballerup, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-04",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497395018",
+      "search_queries": [
+        "product sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497390166",
+      "title": "Quality Engineer, GN Hearing, Præstø",
+      "company": "ReSound",
+      "location": "Præstø, Region Zealand, Denmark",
+      "posted_at": "2026-12-04",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497390166",
+      "search_queries": [
+        "product sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14136221",
+      "title": "Kok til Restaurant Møllehuset i Frederikshavn",
+      "company": "Restaurant Møllehuset ApS",
+      "location": "9900 Frederikshavn",
+      "posted_at": "2026-12-04",
+      "deadline": "2027-01-23",
+      "url": "https://www.jobindex.dk/jobannonce/r14136221",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497361847",
+      "title": "Internship Product Development, Kvadrat, Ebeltoft",
+      "company": "leManoosh",
+      "location": "Ebeltoft, Central Denmark Region, Denmark",
+      "posted_at": "2026-12-04",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497361847",
+      "search_queries": [
+        "product sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495755796",
+      "title": "Health & Safety Manager",
+      "company": "SISK Group",
+      "location": "Fredericia, Region of Southern Denmark, Denmark",
+      "posted_at": "2026-12-04",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495755796",
+      "search_queries": [
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495757719",
+      "title": "Health & Safety Campus Lead",
+      "company": "SISK Group",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-04",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495757719",
+      "search_queries": [
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495777130",
+      "title": "Deputy Director Performance, Risk & Assurance",
+      "company": "UK Regulators' Network",
+      "location": "Ringkøbing-Skjern Municipality, Central Denmark Region, Denmark",
+      "posted_at": "2026-12-04",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495777130",
+      "search_queries": [
+        "circularity",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497394056",
+      "title": "Commodity Manager Electronics, GN Hearing",
+      "company": "ReSound",
+      "location": "Ballerup, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-04",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497394056",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721992",
+      "title": "Byggeleder til grøn og bæredygtig jernbane",
+      "company": "Banedanmark",
+      "location": "København V eller Ringsted",
+      "posted_at": "2026-12-04",
+      "deadline": "2026-12-31",
+      "url": "https://www.jobindex.dk/jobannonce/h1721992",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14136248",
+      "title": "Butiksassistent under 18 år - Svendborg",
+      "company": "Netto",
+      "location": "5700 Svendborg",
+      "posted_at": "2026-12-04",
+      "deadline": "2027-02-01",
+      "url": "https://www.jobindex.dk/jobannonce/r14136248",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14136247",
+      "title": "Butiksassistent under 18 år - Hellerup",
+      "company": "Netto",
+      "location": "2900 Hellerup",
+      "posted_at": "2026-12-04",
+      "deadline": "2027-02-01",
+      "url": "https://www.jobindex.dk/jobannonce/r14136247",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721638",
+      "title": "Weekendafløser til PCR-analyser i serologisk laboratorium",
+      "company": "Eurofins",
+      "location": "Vejen",
+      "posted_at": "2026-12-03",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721638",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721831",
+      "title": "Underviser og formidler til Hillerød Forsynings skole- og besøgstjeneste",
+      "company": "Hillerød Forsyning",
+      "location": null,
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-03",
+      "url": "https://www.jobindex.dk/jobannonce/h1721831",
+      "search_queries": [
+        "cirkulær"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721786",
+      "title": "Udekørende finishmand med håndværksmæssig baggrund",
+      "company": "A/S Boligbeton",
+      "location": "Løsning",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-02",
+      "url": "https://www.jobindex.dk/jobannonce/h1721786",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721462",
+      "title": "Tænketanken Hav søger kommunikations- og presseansvarlig til Danmark Planter Ålegræs",
+      "company": "Tænketanken Hav",
+      "location": "København K",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-20",
+      "url": "https://www.jobindex.dk/jobannonce/h1721462",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497149137",
+      "title": "Teamleder til Center for CNE-operationer i PET's Indhentningsafdeling",
+      "company": "Politi",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497149137",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495711186",
+      "title": "Team Leader - Global Market Access",
+      "company": "UL Solutions",
+      "location": "Ballerup, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495711186",
+      "search_queries": [
+        "LCA",
+        "product sustainability",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721891",
+      "title": "Tandlægevikar til Albertslund Kommunale Tandpleje",
+      "company": "Albertslund Kommune",
+      "location": "Albertslund",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-06",
+      "url": "https://www.jobindex.dk/jobannonce/h1721891",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495496809",
+      "title": "Supply Chain Due Diligence Specialist",
+      "company": "Vestas",
+      "location": "Aarhus, Central Denmark Region, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495496809",
+      "search_queries": [
+        "ESG",
+        "LCA",
+        "circularity",
+        "product sustainability",
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721914",
+      "title": "Strategisk Projektleder til Koncernbæredygtighed",
+      "company": "Andel Holding A/S",
+      "location": "Svinninge og mulighed for hjemmearbejde",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-22",
+      "url": "https://www.jobindex.dk/jobannonce/h1721914",
+      "search_queries": [
+        "ESG",
+        "bæredygtighed",
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498229576",
+      "title": "Strategisk Projektleder til Koncernbæredygtighed",
+      "company": "Andel",
+      "location": "Svinninge, Region Zealand, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498229576",
+      "search_queries": [
+        "ESG",
+        "LCA",
+        "decarbonisation",
+        "product sustainability",
+        "sustainability",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721703",
+      "title": "Strategisk indkøber",
+      "company": "Gram Scientific ApS",
+      "location": "Vojens",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-17",
+      "url": "https://www.jobindex.dk/jobannonce/h1721703",
+      "search_queries": [
+        "ESG"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495720495",
+      "title": "Store Manager F/M - Copenhagen Illum",
+      "company": "Stone Island",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495720495",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14135330",
+      "title": "Sports Group Denmark søger Koordinator for Virksomhedskommunikation og Projektleder",
+      "company": "Sports Group Denmark A/S",
+      "location": "8600 Silkeborg",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-31",
+      "url": "https://www.jobindex.dk/jobannonce/r14135330",
+      "search_queries": [
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498130449",
+      "title": "Specialist inden for kvæg, fodring og klima",
+      "company": "SEGES Innovation",
+      "location": "Aarhus, Central Denmark Region, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498130449",
+      "search_queries": [
+        "ESG",
+        "LCA",
+        "product sustainability",
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721952",
+      "title": "Souschef til Q8 Hørsholm, 37 timer",
+      "company": "Q8 Danmark A/S",
+      "location": "Hørsholm",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-31",
+      "url": "https://www.jobindex.dk/jobannonce/h1721952",
+      "search_queries": [
+        "ESG"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497337027",
+      "title": "Software Developer",
+      "company": "InCommodities",
+      "location": "Aarhus, Central Denmark Region, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497337027",
+      "search_queries": [
+        "ESG",
+        "circularity",
+        "decarbonisation"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721814",
+      "title": "Sikringstekniker",
+      "company": "Bravida Danmark A/S",
+      "location": "Aalborg, Brabrand eller Odense",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-13",
+      "url": "https://www.jobindex.dk/jobannonce/h1721814",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14136200",
+      "title": "Servicetekniker - Aalborg",
+      "company": "Nilfisk-Advance Nordic A/S",
+      "location": "Aalborg",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-31",
+      "url": "https://www.jobindex.dk/jobannonce/r14136200",
+      "search_queries": [
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721871",
+      "title": "Service Engineer",
+      "company": "Accelleron Denmark filial af Accelleron Nordics Oy, Finland",
+      "location": "Munkebo",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-31",
+      "url": "https://www.jobindex.dk/jobannonce/h1721871",
+      "search_queries": [
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498222071",
+      "title": "Senior Solution Architect",
+      "company": "Systematic",
+      "location": "Aarhus, Central Denmark Region, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498222071",
+      "search_queries": [
+        "circularity",
+        "product sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495732791",
+      "title": "Senior Project Manager - JDM",
+      "company": "Pascal Audio",
+      "location": "Herlev, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495732791",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721850",
+      "title": "Senior Programme Manager, Nordics",
+      "company": "KIRKBI A/S",
+      "location": "Billund",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-03",
+      "url": "https://www.jobindex.dk/jobannonce/h1721850",
+      "search_queries": [
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497317559",
+      "title": "Senior Package Manager",
+      "company": "Vattenfall",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497317559",
+      "search_queries": [
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497329153",
+      "title": "Senior Package Manager",
+      "company": "Vattenfall",
+      "location": "Kolding, Region of Southern Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497329153",
+      "search_queries": [
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495497151",
+      "title": "Senior Environmental Consultant",
+      "company": "DNV",
+      "location": "Gentofte, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495497151",
+      "search_queries": [
+        "ESG",
+        "LCA",
+        "decarbonisation",
+        "product sustainability",
+        "sustainability",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495492336",
+      "title": "Senior Environmental Consultant",
+      "company": "DNV",
+      "location": "Esbjerg, Region of Southern Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495492336",
+      "search_queries": [
+        "ESG",
+        "LCA",
+        "decarbonisation",
+        "sustainability",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4494427575",
+      "title": "Senior CE-mærkningskonsulent",
+      "company": "Ramboll",
+      "location": "Odense, Region of Southern Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4494427575",
+      "search_queries": [
+        "product sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498183283",
+      "title": "Senior Backend Engineer",
+      "company": "Lunar",
+      "location": "Aarhus, Central Denmark Region, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498183283",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14135357",
+      "title": "Senior Accounts Associate, G-7, Temporary Position, 364 days, Supply Division, Copenhagen, Denmark #00139120 (Open to EU citi",
+      "company": "UNICEF Danmark",
+      "location": "2100 København Ø",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-31",
+      "url": "https://www.jobindex.dk/jobannonce/r14135357",
+      "search_queries": [
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4489982231",
+      "title": "Salgsleder",
+      "company": "SILVAN",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4489982231",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498193208",
+      "title": "Salgskonsulent Off Premise – København K",
+      "company": "Red Bull",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498193208",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721898",
+      "title": "Salgsassistenter til DSB 7-Eleven Hellerup Station (18 timer om ugen)",
+      "company": "DSB",
+      "location": null,
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-17",
+      "url": "https://www.jobindex.dk/jobannonce/h1721898",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721895",
+      "title": "Salgsassistent til DSB 7-Eleven Høje Taastrup (30 timer om ugen)",
+      "company": "DSB",
+      "location": null,
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-17",
+      "url": "https://www.jobindex.dk/jobannonce/h1721895",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498182580",
+      "title": "Research Manager – DTU Food",
+      "company": "DTU - Technical University of Denmark",
+      "location": "Kongens Lyngby, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498182580",
+      "search_queries": [
+        "product sustainability",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498208888",
+      "title": "Renewable Energy Engineer",
+      "company": "WaveTel ApS",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498208888",
+      "search_queries": [
+        "decarbonisation",
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497302555",
+      "title": "Regulatory Product Surveillance Specialist",
+      "company": "GN Group",
+      "location": "Ballerup, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497302555",
+      "search_queries": [
+        "product sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498128327",
+      "title": "Quality Lead",
+      "company": "Troldtekt A/S",
+      "location": "Videbæk, Central Denmark Region, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498128327",
+      "search_queries": [
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497144136",
+      "title": "Projektleder til Forsyning & Klima i Aalborg",
+      "company": "Artelia Denmark",
+      "location": "Aalborg, North Denmark Region, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497144136",
+      "search_queries": [
+        "ESG",
+        "sustainability",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497304614",
+      "title": "Project Manager, Strategic Initiatives and Annual Summit",
+      "company": "Global Maritime Forum",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497304614",
+      "search_queries": [
+        "ESG",
+        "sustainability",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721899",
+      "title": "Project Controller",
+      "company": "Energy Machines ApS",
+      "location": "København K",
+      "posted_at": "2026-12-03",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721899",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14134673",
+      "title": "Project & Consortium Development Manager - Faculty of Science, SDU",
+      "company": "Syddansk Universitet",
+      "location": "5230 Odense M",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-16",
+      "url": "https://www.jobindex.dk/jobannonce/r14134673",
+      "search_queries": [
+        "climate"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14136099",
+      "title": "Programme Officer, Economic Transformation",
+      "company": "KR Foundation",
+      "location": "København",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-31",
+      "url": "https://www.jobindex.dk/jobannonce/r14136099",
+      "search_queries": [
+        "climate"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721906",
+      "title": "Production Optimisation Specialist, Danmark Protein - Videbæk",
+      "company": "Arla Foods amba",
+      "location": null,
+      "posted_at": "2026-12-03",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721906",
+      "search_queries": [
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495466337",
+      "title": "Product Owner",
+      "company": "LEMAN",
+      "location": "Fredericia, Region of Southern Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495466337",
+      "search_queries": [
+        "LCA"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495458622",
+      "title": "Product Owner",
+      "company": "LEMAN",
+      "location": "Greve Strand, Region Zealand, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495458622",
+      "search_queries": [
+        "LCA"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498182648",
+      "title": "Product Compliance Manager",
+      "company": "Alfa Laval",
+      "location": "Søborg, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498182648",
+      "search_queries": [
+        "LCA",
+        "product sustainability",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498147154",
+      "title": "Postdoc in Polymer Synthesis, Biopolymer Modification and Recycling of Polymers - DTU Chemical Engineering",
+      "company": "DTU - Technical University of Denmark",
+      "location": "Kongens Lyngby, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498147154",
+      "search_queries": [
+        "LCA",
+        "product sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14135380",
+      "title": "Postdoc in Hydrodynamic Data Assimilation and AI",
+      "company": "Aalborg Universitet",
+      "location": "Aalborg",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-16",
+      "url": "https://www.jobindex.dk/jobannonce/r14135380",
+      "search_queries": [
+        "climate",
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498128446",
+      "title": "Postdoc in Hydrodynamic Data Assimilation and AI",
+      "company": "Aalborg University",
+      "location": "Aalborg, North Denmark Region, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498128446",
+      "search_queries": [
+        "LCA"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4496762952",
+      "title": "PhD scholarship in Field Investigation and Remediation of PFAS-Contaminated Sites - DTU Sustain",
+      "company": "DTU - Technical University of Denmark",
+      "location": "Kongens Lyngby, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4496762952",
+      "search_queries": [
+        "LCA"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721876",
+      "title": "Områdechef for KMA og Bæredygtighed",
+      "company": "MT Højgaard Danmark A/S",
+      "location": "Søborg",
+      "posted_at": "2026-12-03",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721876",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497198484",
+      "title": "Områdechef for KMA og Bæredygtighed",
+      "company": "MT Højgaard Danmark",
+      "location": "Copenhagen Metropolitan Area",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497198484",
+      "search_queries": [
+        "ESG",
+        "LCA",
+        "product sustainability",
+        "sustainability",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14135088",
+      "title": "Midlertidig stilling som forsker til Veterancentrets Videncenter",
+      "company": "Forsvaret",
+      "location": "Sydsjælland",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-16",
+      "url": "https://www.jobindex.dk/jobannonce/r14135088",
+      "search_queries": [
+        "cirkulær"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495701471",
+      "title": "Microsoft Cloud & Security Engineer",
+      "company": "DCC Energi A/S",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495701471",
+      "search_queries": [
+        "LCA"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497323593",
+      "title": "Mechanical Design Engineer",
+      "company": "Coloplast",
+      "location": "Humlebæk, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497323593",
+      "search_queries": [
+        "LCA",
+        "product sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14136176",
+      "title": "MEAL Officer",
+      "company": "Dansk Flygtningehjælp",
+      "location": null,
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-31",
+      "url": "https://www.jobindex.dk/jobannonce/r14136176",
+      "search_queries": [
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721944",
+      "title": "Maskinpasser dag/nat",
+      "company": "Amcor",
+      "location": "Randers SØ",
+      "posted_at": "2026-12-03",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721944",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721790",
+      "title": "Maskinoperatør",
+      "company": "DS Smith Packaging Denmark A/S",
+      "location": "Fredericia",
+      "posted_at": "2026-12-03",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721790",
+      "search_queries": [
+        "bæredygtighed",
+        "cirkulær"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498124732",
+      "title": "Leder for kvæg, fodring og klima",
+      "company": "SEGES Innovation",
+      "location": "Aarhus, Central Denmark Region, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498124732",
+      "search_queries": [
+        "ESG",
+        "circularity",
+        "product sustainability",
+        "sustainability",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721878",
+      "title": "Lagermedarbejder",
+      "company": "Oase Outdoors ApS",
+      "location": "Give",
+      "posted_at": "2026-12-03",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721878",
+      "search_queries": [
+        "ESG"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14134872",
+      "title": "Lager koordinator på fuld tid, søges",
+      "company": "Circular Furniture ApS",
+      "location": "2750 Ballerup",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-19",
+      "url": "https://www.jobindex.dk/jobannonce/r14134872",
+      "search_queries": [
+        "cirkulær"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721800",
+      "title": "Køkkenmedhjælper med sans for gode råvarer og grøn omtanke (35 timer/uge)",
+      "company": "Ishøj Strand Danhostel",
+      "location": null,
+      "posted_at": "2026-12-03",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721800",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721975",
+      "title": "Kickstart din karriere som administrationselev i Back Office",
+      "company": "Newsec Property Asset Management Denmark A/S",
+      "location": "Kgs. Lyngby",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-27",
+      "url": "https://www.jobindex.dk/jobannonce/h1721975",
+      "search_queries": [
+        "ESG",
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498128993",
+      "title": "Key Account Manager Utility - Denmark",
+      "company": "Sungrow Europe",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498128993",
+      "search_queries": [
+        "ESG",
+        "circularity",
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721739",
+      "title": "Jobkonsulent – med fokus på ordinære løntimer og holdbare løsninger",
+      "company": "Haderslev Kommune",
+      "location": "Haderslev",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-14",
+      "url": "https://www.jobindex.dk/jobannonce/h1721739",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14135359",
+      "title": "Interim Head of Sustainable Supply Chains, Copenhagen",
+      "company": "UNOPS",
+      "location": "2100 København Ø",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-31",
+      "url": "https://www.jobindex.dk/jobannonce/r14135359",
+      "search_queries": [
+        "climate",
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495473573",
+      "title": "Interim Head of Sustainable Supply Chains",
+      "company": "UNOPS",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495473573",
+      "search_queries": [
+        "ESG",
+        "circularity",
+        "product sustainability",
+        "sustainability",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721717",
+      "title": "Instruktør – indsatsleder – operationschef",
+      "company": "Østjyllands Brandvæsen I/S",
+      "location": "Aarhus V",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-20",
+      "url": "https://www.jobindex.dk/jobannonce/h1721717",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721889",
+      "title": "HR Partner",
+      "company": "AREPA Danmark A/S",
+      "location": "Karlslunde eller Silkeborg",
+      "posted_at": "2026-12-03",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721889",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721782",
+      "title": "HR Data & Compensation Specialist",
+      "company": "Scandlines",
+      "location": "Copenhagen",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-04",
+      "url": "https://www.jobindex.dk/jobannonce/h1721782",
+      "search_queries": [
+        "ESG",
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721854",
+      "title": "HR Business Partner til Poul Schmiths kontor i Aarhus",
+      "company": "Poul Schmith/Kammeradvokaten",
+      "location": "Aarhus",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-15",
+      "url": "https://www.jobindex.dk/jobannonce/h1721854",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498181495",
+      "title": "Heat Reuse Manager",
+      "company": "atNorth",
+      "location": "Skovlunde, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498181495",
+      "search_queries": [
+        "ESG",
+        "circularity",
+        "decarbonisation",
+        "product sustainability",
+        "sustainability",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498175849",
+      "title": "Heat Reuse Coordinator",
+      "company": "atNorth",
+      "location": "Skovlunde, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498175849",
+      "search_queries": [
+        "ESG",
+        "decarbonisation",
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4489273151",
+      "title": "Head of HR",
+      "company": "SILVAN",
+      "location": "Aarhus, Central Denmark Region, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4489273151",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721832",
+      "title": "Grønlands Naturinstitut søger en forsker til optællinger af pattedyr-bestande",
+      "company": "Grønlands Selvstyre",
+      "location": "Nuuk",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-08",
+      "url": "https://www.jobindex.dk/jobannonce/h1721832",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498235186",
+      "title": "Graduate Recruitment Analyst",
+      "company": "Canonical",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498235186",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14136195",
+      "title": "Graduate Program - Finance, Marketing & Supply Chain",
+      "company": "LEO Pharma",
+      "location": "Ballerup",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-31",
+      "url": "https://www.jobindex.dk/jobannonce/r14136195",
+      "search_queries": [
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721755",
+      "title": "Global QHSE Lead",
+      "company": "PRO&CO",
+      "location": "Herning",
+      "posted_at": "2026-12-03",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721755",
+      "search_queries": [
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498118856",
+      "title": "Global QHSE Lead",
+      "company": "PRO&CO A/S",
+      "location": "Herning, Central Denmark Region, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498118856",
+      "search_queries": [
+        "ESG",
+        "product sustainability",
+        "sustainability",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498163298",
+      "title": "Global General Manager – Team Sales & Clubs",
+      "company": "Unisport A/S",
+      "location": "Copenhagen Metropolitan Area",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498163298",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721846",
+      "title": "Floormanager",
+      "company": "Bunker Holding A/S",
+      "location": null,
+      "posted_at": "2026-12-03",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721846",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14134678",
+      "title": "Financial Controller",
+      "company": "team.blue Denmark A/S",
+      "location": "8660 Skanderborg",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-27",
+      "url": "https://www.jobindex.dk/jobannonce/r14134678",
+      "search_queries": [
+        "ESG",
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14135361",
+      "title": "Finance Senior Analyst (Planning and Budgeting), Copenhagen",
+      "company": "UNOPS",
+      "location": "2100 København Ø",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-31",
+      "url": "https://www.jobindex.dk/jobannonce/r14135361",
+      "search_queries": [
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498153244",
+      "title": "Field Quality Analysis Engineer",
+      "company": "Danfoss",
+      "location": "Gråsten, Region of Southern Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498153244",
+      "search_queries": [
+        "product sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497125908",
+      "title": "Fagingeniør til Forsyning & Klima Aalborg",
+      "company": "Artelia Denmark",
+      "location": "Aalborg, North Denmark Region, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497125908",
+      "search_queries": [
+        "LCA",
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721908",
+      "title": "EU Taksonomi & ESG-data Specialist til Koncernbæredygtighed",
+      "company": "Andel Holding A/S",
+      "location": "Svinninge og mulighed for hjemmearbejde",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-22",
+      "url": "https://www.jobindex.dk/jobannonce/h1721908",
+      "search_queries": [
+        "ESG",
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498214860",
+      "title": "EU Taksonomi & ESG-data Specialist til Koncernbæredygtighed",
+      "company": "Andel",
+      "location": "Svinninge, Region Zealand, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498214860",
+      "search_queries": [
+        "ESG",
+        "LCA",
+        "product sustainability",
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721934",
+      "title": "Driftstekniker/reparatør til faste skift – dag, aften eller nat",
+      "company": "Amcor",
+      "location": "Randers SØ",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-31",
+      "url": "https://www.jobindex.dk/jobannonce/h1721934",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721858",
+      "title": "Driftsleder til Vand & Varme",
+      "company": "Halsnæs Forsyning",
+      "location": "Frederiksværk",
+      "posted_at": "2026-12-03",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721858",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497333828",
+      "title": "Driftsleder - Helsingør - Ålsgårde - Gilleleje området",
+      "company": "Netto, Salling Group",
+      "location": "Helsingør, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497333828",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721978",
+      "title": "Driftschef til udvikling af ejendomme",
+      "company": "Newsec Property Asset Management Denmark A/S",
+      "location": "Kgs. Lyngby",
+      "posted_at": "2026-12-03",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721978",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14135356",
+      "title": "Donor Engagement and Resource Mobilization Specialist",
+      "company": "UNEP Copenhagen Climate Center",
+      "location": "2100 København Ø",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-31",
+      "url": "https://www.jobindex.dk/jobannonce/r14135356",
+      "search_queries": [
+        "climate"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721799",
+      "title": "Data Engineer/Developer",
+      "company": "Bankdata",
+      "location": "Fredericia",
+      "posted_at": "2026-12-03",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721799",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498202341",
+      "title": "Copywriter & Content Manager",
+      "company": "Lenus",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498202341",
+      "search_queries": [
+        "LCA"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721619",
+      "title": "Chef for Medlemskabssalg til Lederne",
+      "company": "Lederne",
+      "location": "København S",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-13",
+      "url": "https://www.jobindex.dk/jobannonce/h1721619",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495471534",
+      "title": "Branch Director",
+      "company": "GSM - Green SM",
+      "location": "Copenhagen Metropolitan Area",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495471534",
+      "search_queries": [
+        "circularity",
+        "sustainability manager"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4497143375",
+      "title": "Bliv softwareudvikler hos PET - arbejd med iOS under overfladen",
+      "company": "Politi",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4497143375",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14136092",
+      "title": "Assistant Professor in Air Pollution Modeling",
+      "company": "Aarhus Universitet",
+      "location": "Aarhus",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-31",
+      "url": "https://www.jobindex.dk/jobannonce/r14136092",
+      "search_queries": [
+        "climate"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14134916",
+      "title": "Assistant Professor in Air Pollution Modeling",
+      "company": "Atmosfæriske Emissioner og Modellering",
+      "location": "4000 Roskilde",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-03",
+      "url": "https://www.jobindex.dk/jobannonce/r14134916",
+      "search_queries": [
+        "climate"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498211651",
+      "title": "Assistant Professor in Air Pollution Modeling",
+      "company": "European Geosciences Union (EGU)",
+      "location": "Roskilde, Region Zealand, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498211651",
+      "search_queries": [
+        "ESG",
+        "LCA"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4498145447",
+      "title": "Allround Bogholder",
+      "company": "Philipson Wine",
+      "location": "Kokkedal, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-03",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4498145447",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721857",
+      "title": "Akademisk medarbejder til AI og digital udvikling (deltid) - Afd. for Økonomi og Regnskab",
+      "company": "DTU, Danmarks Tekniske Universitet",
+      "location": "Kgs. Lyngby",
+      "posted_at": "2026-12-03",
+      "deadline": "2026-12-17",
+      "url": "https://www.jobindex.dk/jobannonce/h1721857",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14136178",
+      "title": "Administration Assistant (On Third Party Payroll)",
+      "company": "DEIF A/S",
+      "location": "Indien",
+      "posted_at": "2026-12-03",
+      "deadline": "2027-01-31",
+      "url": "https://www.jobindex.dk/jobannonce/r14136178",
+      "search_queries": [
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1721457",
+      "title": "Otis søger 2 erfarne elevatorteknikere til reparation og service på Sjælland",
+      "company": "OTIS A/S",
+      "location": null,
+      "posted_at": "2026-12-02",
+      "deadline": "ASAP",
+      "url": "https://www.jobindex.dk/jobannonce/h1721457",
+      "search_queries": [
+        "ESG"
+      ],
+      "first_seen_at": "2026-12-04T07:22:51+01:00",
+      "last_seen_at": "2026-12-04T07:22:51+01:00"
+    }
+  ]
+}
