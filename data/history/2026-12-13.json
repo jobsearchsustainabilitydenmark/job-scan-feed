@@ -1,0 +1,277 @@
+{
+  "generated_at": "2026-12-13T21:24:21+01:00",
+  "scan_window_hours": 30,
+  "sources": {
+    "jobindex": {
+      "status": "partial",
+      "pages_ok": 11,
+      "raw_results": 131,
+      "unique_results": 118,
+      "errors": [
+        "climate p1: HTTPError: 429 Client Error: Too Many Requests for url: https://www.jobindex.dk/jobsoegning?q=climate&page=1&jobage=3&sort=date"
+      ]
+    },
+    "linkedin": {
+      "status": "ok",
+      "queries_ok": 8,
+      "raw_results": 68,
+      "unique_results": 38,
+      "errors": []
+    }
+  },
+  "counts": {
+    "raw_unique_jobs_seen_this_run": 156,
+    "new_jobs": 16
+  },
+  "controls": {
+    "expected_linkedin_job_ids": [],
+    "found_linkedin_job_ids": [],
+    "missing_linkedin_job_ids": []
+  },
+  "new_jobs": [
+    {
+      "source": "jobindex",
+      "source_id": "h1724439",
+      "title": "Sygeplejerske med klinisk overblik og fagligt ansvar til dagvagt på Rosenlund Plejeboliger",
+      "company": "Seniorcentret Egegården",
+      "location": "Søborg",
+      "posted_at": "2026-12-13",
+      "deadline": "2027-01-10",
+      "url": "https://www.jobindex.dk/jobannonce/h1724439",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4501793686",
+      "title": "SoMe & Brand Manager",
+      "company": "VERA Drink",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-13",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4501793686",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4495995321",
+      "title": "Senior Software Engineer – SECTRO",
+      "company": "BEUMER Group",
+      "location": "Aarhus, Central Denmark Region, Denmark",
+      "posted_at": "2026-12-13",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4495995321",
+      "search_queries": [
+        "ESG"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4501785708",
+      "title": "Senior AI Engineer",
+      "company": "PowerMatch",
+      "location": "Copenhagen Metropolitan Area",
+      "posted_at": "2026-12-13",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4501785708",
+      "search_queries": [
+        "ESG"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4485387204",
+      "title": "Senior AI Developer",
+      "company": "Bankdata",
+      "location": "Silkeborg, Central Denmark Region, Denmark",
+      "posted_at": "2026-12-13",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4485387204",
+      "search_queries": [
+        "ESG"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4500903825",
+      "title": "QA & Documentation Automation Engineer",
+      "company": "Truvio",
+      "location": "Viby, Region of Southern Denmark, Denmark",
+      "posted_at": "2026-12-13",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4500903825",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4501774911",
+      "title": "PhD Stipend in Biogenic Sewer Concrete Corrosion: Understanding Corrosion Processes at the Microscopic Scale",
+      "company": "Aalborg University",
+      "location": "Aalborg, North Denmark Region, Denmark",
+      "posted_at": "2026-12-13",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4501774911",
+      "search_queries": [
+        "ESG",
+        "LCA",
+        "circularity",
+        "decarbonisation",
+        "product sustainability"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1717543",
+      "title": "PhD scholarships in Thermal Management of Electric Vehicle Batteries and Charging Systems for Ultra-Fast Charging - DTU Construct",
+      "company": "DTU, Danmarks Tekniske Universitet",
+      "location": "Kongens Lyngby",
+      "posted_at": "2026-12-13",
+      "deadline": "2027-01-10",
+      "url": "https://www.jobindex.dk/jobannonce/h1717543",
+      "search_queries": [
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1724380",
+      "title": "PhD scholarship in Socio-Economic and Regulatory Modelling for the European Digital Twin Ocean - DTU Wind",
+      "company": "DTU, Danmarks Tekniske Universitet",
+      "location": "Roskilde",
+      "posted_at": "2026-12-13",
+      "deadline": "2027-01-10",
+      "url": "https://www.jobindex.dk/jobannonce/h1724380",
+      "search_queries": [
+        "sustainability"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4492352817",
+      "title": "Global BMC Assurance Supervising Associate (Audit) - 12-month Fixed-Term Contract",
+      "company": "EY",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-13",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4492352817",
+      "search_queries": [
+        "ESG"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4501775323",
+      "title": "Global AI & Digital Postgraduate Program (m/f/d)",
+      "company": "Danfoss",
+      "location": "Nordborg, Region of Southern Denmark, Denmark",
+      "posted_at": "2026-12-13",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4501775323",
+      "search_queries": [
+        "ESG"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4484867559",
+      "title": "Driftsleder - Brøndby",
+      "company": "Netto, Salling Group",
+      "location": "Brøndby Municipality, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-13",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4484867559",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4485391025",
+      "title": "Customer Experience Account Manager",
+      "company": "Danfoss",
+      "location": "Nordborg, Region of Southern Denmark, Denmark",
+      "posted_at": "2026-12-13",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4485391025",
+      "search_queries": [
+        "ESG"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4499578474",
+      "title": "Senior Software Engineer",
+      "company": "Koda Tech",
+      "location": "Aarhus, Central Denmark Region, Denmark",
+      "posted_at": "2026-12-12",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4499578474",
+      "search_queries": [
+        "ESG"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4413819451",
+      "title": "Konstruktionsingeniør",
+      "company": "Artelia Denmark",
+      "location": "Fredericia, Region of Southern Denmark, Denmark",
+      "posted_at": "2026-12-12",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4413819451",
+      "search_queries": [
+        "LCA"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4492815474",
+      "title": "Forward Deployed AI Engineer, Internship, Denmark - BCG X",
+      "company": "BCG X",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-12",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4492815474",
+      "search_queries": [
+        "ESG"
+      ],
+      "first_seen_at": "2026-12-13T21:24:21+01:00",
+      "last_seen_at": "2026-12-13T21:24:21+01:00"
+    }
+  ]
+}
