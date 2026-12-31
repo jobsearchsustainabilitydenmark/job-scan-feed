@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-12-31T14:30:16+01:00",
+  "scan_window_hours": 30,
+  "sources": {
+    "jobindex": {
+      "status": "partial",
+      "pages_ok": 7,
+      "raw_results": 50,
+      "unique_results": 47,
+      "errors": [
+        "bæredygtighed p1: HTTPError: 429 Client Error: Too Many Requests for url: https://www.jobindex.dk/jobsoegning?q=b%C3%A6redygtighed&page=1&jobage=3&sort=date",
+        "bæredygtighed p2: HTTPError: 429 Client Error: Too Many Requests for url: https://www.jobindex.dk/jobsoegning?q=b%C3%A6redygtighed&page=2&jobage=3&sort=date"
+      ]
+    },
+    "linkedin": {
+      "status": "ok",
+      "queries_ok": 8,
+      "raw_results": 40,
+      "unique_results": 27,
+      "errors": []
+    }
+  },
+  "counts": {
+    "raw_unique_jobs_seen_this_run": 74,
+    "new_jobs": 8
+  },
+  "controls": {
+    "expected_linkedin_job_ids": [],
+    "found_linkedin_job_ids": [],
+    "missing_linkedin_job_ids": []
+  },
+  "new_jobs": [
+    {
+      "source": "jobindex",
+      "source_id": "r14175562",
+      "title": "ESG Assistent",
+      "company": "jem & fix A/S",
+      "location": "7100 Vejle",
+      "posted_at": "2026-12-31",
+      "deadline": "2027-02-28",
+      "url": "https://www.jobindex.dk/jobannonce/r14175562",
+      "search_queries": [
+        "ESG"
+      ],
+      "first_seen_at": "2026-12-31T14:30:16+01:00",
+      "last_seen_at": "2026-12-31T14:30:16+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4507573859",
+      "title": "ESG Assistent",
+      "company": "jem & fix",
+      "location": "Vejle, Region of Southern Denmark, Denmark",
+      "posted_at": "2026-12-31",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4507573859",
+      "search_queries": [
+        "ESG",
+        "climate",
+        "product sustainability"
+      ],
+      "first_seen_at": "2026-12-31T14:30:16+01:00",
+      "last_seen_at": "2026-12-31T14:30:16+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4506564064",
+      "title": "Senior Machine Learning Engineer",
+      "company": "Too Good To Go",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-30",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4506564064",
+      "search_queries": [
+        "ESG",
+        "circularity",
+        "product sustainability"
+      ],
+      "first_seen_at": "2026-12-31T14:30:16+01:00",
+      "last_seen_at": "2026-12-31T14:30:16+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "h1729600",
+      "title": "Sekretariatskonsulent til kommunikation, ledelsesbetjening og klima",
+      "company": "Favrskov Kommune",
+      "location": "Hammel",
+      "posted_at": "2026-12-30",
+      "deadline": "2027-01-10",
+      "url": "https://www.jobindex.dk/jobannonce/h1729600",
+      "search_queries": [
+        "klima"
+      ],
+      "first_seen_at": "2026-12-31T14:30:16+01:00",
+      "last_seen_at": "2026-12-31T14:30:16+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4506563922",
+      "title": "Salgs- og servicemedarbejder til Pelicans helt nye center i Farum",
+      "company": "Pelican Self Storage",
+      "location": "Furesø Municipality, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-30",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4506563922",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2026-12-31T14:30:16+01:00",
+      "last_seen_at": "2026-12-31T14:30:16+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4507383559",
+      "title": "Sales Development Representative (SDR)",
+      "company": "North ESG",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-30",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4507383559",
+      "search_queries": [
+        "ESG",
+        "circularity",
+        "climate"
+      ],
+      "first_seen_at": "2026-12-31T14:30:16+01:00",
+      "last_seen_at": "2026-12-31T14:30:16+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4505928252",
+      "title": "Lead Business Development Manager – Asset & Operations Management",
+      "company": "PEAK Wind",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-30",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4505928252",
+      "search_queries": [
+        "climate"
+      ],
+      "first_seen_at": "2026-12-31T14:30:16+01:00",
+      "last_seen_at": "2026-12-31T14:30:16+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4506539467",
+      "title": "Head of Global EHS",
+      "company": "Bavarian Nordic",
+      "location": "Kvistgård, Capital Region of Denmark, Denmark",
+      "posted_at": "2026-12-30",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4506539467",
+      "search_queries": [
+        "ESG"
+      ],
+      "first_seen_at": "2026-12-31T14:30:16+01:00",
+      "last_seen_at": "2026-12-31T14:30:16+01:00"
+    }
+  ]
+}
