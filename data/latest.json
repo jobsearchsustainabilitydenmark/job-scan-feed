@@ -1,28 +1,25 @@
 {
-  "generated_at": "2027-01-01T14:58:36+01:00",
+  "generated_at": "2027-01-02T13:39:38+01:00",
   "scan_window_hours": 30,
   "sources": {
     "jobindex": {
-      "status": "partial",
-      "pages_ok": 8,
-      "raw_results": 60,
-      "unique_results": 59,
-      "errors": [
-        "ESG p1: HTTPError: 429 Client Error: Too Many Requests for url: https://www.jobindex.dk/jobsoegning?q=ESG&page=1&jobage=3&sort=date",
-        "ESG p2: HTTPError: 429 Client Error: Too Many Requests for url: https://www.jobindex.dk/jobsoegning?q=ESG&page=2&jobage=3&sort=date"
-      ]
+      "status": "ok",
+      "pages_ok": 9,
+      "raw_results": 53,
+      "unique_results": 51,
+      "errors": []
     },
     "linkedin": {
       "status": "ok",
       "queries_ok": 8,
-      "raw_results": 50,
-      "unique_results": 42,
+      "raw_results": 80,
+      "unique_results": 55,
       "errors": []
     }
   },
   "counts": {
-    "raw_unique_jobs_seen_this_run": 101,
-    "new_jobs": 34
+    "raw_unique_jobs_seen_this_run": 106,
+    "new_jobs": 27
   },
   "controls": {
     "expected_linkedin_job_ids": [],
@@ -31,514 +28,409 @@
   },
   "new_jobs": [
     {
-      "source": "linkedin",
-      "source_id": "4499705666",
-      "title": "Technical Product Lead (TPL) - DS MSAT",
-      "company": "FUJIFILM Biotechnologies",
-      "location": "Hillerød, Capital Region of Denmark, Denmark",
-      "posted_at": "2027-01-01",
-      "deadline": null,
-      "url": "https://www.linkedin.com/jobs/view/4499705666",
+      "source": "jobindex",
+      "source_id": "r14176164",
+      "title": "Souschef - nat - Nordhavn",
+      "company": "Netto",
+      "location": "2150 Nordhavn",
+      "posted_at": "2027-01-02",
+      "deadline": "2027-03-02",
+      "url": "https://www.jobindex.dk/jobannonce/r14176164",
       "search_queries": [
-        "product sustainability"
+        "bæredygtighed"
       ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
     },
     {
       "source": "linkedin",
-      "source_id": "4498739148",
-      "title": "Senior Projektleder - Almennyttigt boligbyggeri, Arkitema",
-      "company": "COWI",
-      "location": "Copenhagen, Capital Region of Denmark, Denmark",
-      "posted_at": "2027-01-01",
+      "source_id": "4506025851",
+      "title": "Sales Consultant",
+      "company": "Ayvens",
+      "location": "Taastrup, Capital Region of Denmark, Denmark",
+      "posted_at": "2027-01-02",
       "deadline": null,
-      "url": "https://www.linkedin.com/jobs/view/4498739148",
+      "url": "https://www.linkedin.com/jobs/view/4506025851",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4507971795",
+      "title": "Quality Lead",
+      "company": "Troldtekt A/S",
+      "location": "Videbæk, Central Denmark Region, Denmark",
+      "posted_at": "2027-01-02",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4507971795",
       "search_queries": [
         "sustainability manager"
       ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
     },
     {
       "source": "linkedin",
-      "source_id": "4499641733",
-      "title": "Senior Mechanical Engineer",
-      "company": "Demant",
-      "location": "Copenhagen Municipality, Capital Region of Denmark, Denmark",
+      "source_id": "4501352081",
+      "title": "Project Engineer - Danish Speaker (m/f)",
+      "company": "Air Liquide",
+      "location": "Horsens, Central Denmark Region, Denmark",
+      "posted_at": "2027-01-02",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4501352081",
+      "search_queries": [
+        "LCA"
+      ],
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4501345230",
+      "title": "Plant Manager - Grindsted",
+      "company": "IFF",
+      "location": "Grindsted, Region of Southern Denmark, Denmark",
+      "posted_at": "2027-01-02",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4501345230",
+      "search_queries": [
+        "sustainability manager"
+      ],
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4506576532",
+      "title": "Konsulent/projektleder til at drive udvikling af agentiske workflows i AI Center of Excellence",
+      "company": "Nykredit",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2027-01-02",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4506576532",
+      "search_queries": [
+        "circularity"
+      ],
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14176136",
+      "title": "Gourmetslagterelev - kun 2 år - Ribe",
+      "company": "føtex",
+      "location": "6760 Ribe",
+      "posted_at": "2027-01-02",
+      "deadline": "2027-03-02",
+      "url": "https://www.jobindex.dk/jobannonce/r14176136",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4501354589",
+      "title": "Finance Manager",
+      "company": "Watts Water Technologies",
+      "location": "Vildbjerg, Central Denmark Region, Denmark",
+      "posted_at": "2027-01-02",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4501354589",
+      "search_queries": [
+        "climate"
+      ],
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14176111",
+      "title": "Butiksassistent under 18 år - Vanløse",
+      "company": "Netto",
+      "location": "2720 Vanløse",
+      "posted_at": "2027-01-02",
+      "deadline": "2027-03-02",
+      "url": "https://www.jobindex.dk/jobannonce/r14176111",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14176107",
+      "title": "Butiksassistent under 18 år - Odense NV",
+      "company": "Netto",
+      "location": "5210 Odense NV",
+      "posted_at": "2027-01-02",
+      "deadline": "2027-03-02",
+      "url": "https://www.jobindex.dk/jobannonce/r14176107",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14176162",
+      "title": "Butiksassistent under 18 år - København S",
+      "company": "Netto",
+      "location": "2300 København S",
+      "posted_at": "2027-01-02",
+      "deadline": "2027-03-02",
+      "url": "https://www.jobindex.dk/jobannonce/r14176162",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14176110",
+      "title": "Butiksassistent under 18 år - København NV",
+      "company": "Netto",
+      "location": "2400 København NV",
+      "posted_at": "2027-01-02",
+      "deadline": "2027-03-02",
+      "url": "https://www.jobindex.dk/jobannonce/r14176110",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14175981",
+      "title": "Uviklingsorienteret afdelingsleder til Othello Plejehjem",
+      "company": "Fredericia Kommune",
+      "location": "7000 Fredericia",
+      "posted_at": "2027-01-01",
+      "deadline": "2027-03-01",
+      "url": "https://www.jobindex.dk/jobannonce/r14175981",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14175975",
+      "title": "Studiejob i Eurofins VBM Laboratoriet A/S som Laboratoriemedhjælper",
+      "company": "Eurofins VBM Laboratoriet A/S",
+      "location": "9440 Aabybro",
+      "posted_at": "2027-01-01",
+      "deadline": "2027-03-01",
+      "url": "https://www.jobindex.dk/jobannonce/r14175975",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4499148087",
+      "title": "Site Operations Specialist (m/w/d)",
+      "company": "Vestas",
+      "location": "Aarhus, Central Denmark Region, Denmark",
       "posted_at": "2027-01-01",
       "deadline": null,
-      "url": "https://www.linkedin.com/jobs/view/4499641733",
+      "url": "https://www.linkedin.com/jobs/view/4499148087",
       "search_queries": [
-        "product sustainability"
+        "climate"
       ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
     },
     {
       "source": "linkedin",
-      "source_id": "4500136393",
-      "title": "Network & Retail Performance Lead | Denmark",
-      "company": "Polestar",
+      "source_id": "4477161760",
+      "title": "Senior Android Engineer",
+      "company": "Veo Technologies",
       "location": "Copenhagen, Capital Region of Denmark, Denmark",
       "posted_at": "2027-01-01",
       "deadline": null,
-      "url": "https://www.linkedin.com/jobs/view/4500136393",
+      "url": "https://www.linkedin.com/jobs/view/4477161760",
       "search_queries": [
         "circularity"
       ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
+    },
+    {
+      "source": "jobindex",
+      "source_id": "r14175979",
+      "title": "Psykolog søges til Helhedstilbuddet Brøndagerskolen",
+      "company": "Albertslund Kommune",
+      "location": "2620 Albertslund",
+      "posted_at": "2027-01-01",
+      "deadline": "2027-03-01",
+      "url": "https://www.jobindex.dk/jobannonce/r14175979",
+      "search_queries": [
+        "bæredygtighed"
+      ],
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
     },
     {
       "source": "linkedin",
-      "source_id": "4500129839",
-      "title": "Head of Design",
-      "company": "Coloplast",
-      "location": "Humlebæk, Capital Region of Denmark, Denmark",
+      "source_id": "4501024624",
+      "title": "Projektleder inden for Lufthavne og Infrastruktur",
+      "company": "Jacobs",
+      "location": "Copenhagen Metropolitan Area",
       "posted_at": "2027-01-01",
       "deadline": null,
-      "url": "https://www.linkedin.com/jobs/view/4500129839",
+      "url": "https://www.linkedin.com/jobs/view/4501024624",
       "search_queries": [
-        "circularity"
+        "sustainability manager"
       ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
     },
     {
       "source": "linkedin",
-      "source_id": "4501681237",
-      "title": "Electrical Engineer - Amplifier Products",
+      "source_id": "4499716545",
+      "title": "People & Culture Country Partner Denmark",
+      "company": "Vattenfall",
+      "location": "Kolding, Region of Southern Denmark, Denmark",
+      "posted_at": "2027-01-01",
+      "deadline": null,
+      "url": "https://www.linkedin.com/jobs/view/4499716545",
+      "search_queries": [
+        "climate"
+      ],
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
+    },
+    {
+      "source": "linkedin",
+      "source_id": "4501677420",
+      "title": "Mechanical Engineer - Amplifier Products",
       "company": "Pascal Audio",
       "location": "Herlev, Capital Region of Denmark, Denmark",
       "posted_at": "2027-01-01",
       "deadline": null,
-      "url": "https://www.linkedin.com/jobs/view/4501681237",
+      "url": "https://www.linkedin.com/jobs/view/4501677420",
       "search_queries": [
-        "circularity"
+        "product sustainability"
       ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
     },
     {
       "source": "linkedin",
-      "source_id": "4499700705",
-      "title": "Driftsleder - Valby",
-      "company": "Netto, Salling Group",
-      "location": "Valby, Capital Region of Denmark, Denmark",
+      "source_id": "4492409865",
+      "title": "Maritime Product Manager",
+      "company": "Systematic",
+      "location": "Aarhus, Central Denmark Region, Denmark",
       "posted_at": "2027-01-01",
       "deadline": null,
-      "url": "https://www.linkedin.com/jobs/view/4499700705",
+      "url": "https://www.linkedin.com/jobs/view/4492409865",
       "search_queries": [
-        "circularity"
+        "product sustainability"
       ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
     },
     {
       "source": "linkedin",
-      "source_id": "4499701674",
-      "title": "Driftsleder - Hillerød",
-      "company": "Netto, Salling Group",
-      "location": "Hillerød, Capital Region of Denmark, Denmark",
+      "source_id": "4499731330",
+      "title": "Maintenance Electric Technician til Asnæsværket",
+      "company": "Ørsted",
+      "location": "Kalundborg, Region Zealand, Denmark",
       "posted_at": "2027-01-01",
       "deadline": null,
-      "url": "https://www.linkedin.com/jobs/view/4499701674",
-      "search_queries": [
-        "circularity"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175815",
-      "title": "DIAS Fellow (Assistant Professor – 6-year tenure track) in Strategy and Organization",
-      "company": "Syddansk Universitet",
-      "location": "5230 Odense M",
-      "posted_at": "2027-01-01",
-      "deadline": "2027-02-24",
-      "url": "https://www.jobindex.dk/jobannonce/r14175815",
-      "search_queries": [
-        "sustainability"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175872",
-      "title": "Butiksassistent under 18 år - Vipperød",
-      "company": "Netto",
-      "location": "4390 Vipperød",
-      "posted_at": "2027-01-01",
-      "deadline": "2027-03-01",
-      "url": "https://www.jobindex.dk/jobannonce/r14175872",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175823",
-      "title": "1. assistent - København S",
-      "company": "Netto",
-      "location": "2300 København S",
-      "posted_at": "2027-01-01",
-      "deadline": "2027-03-01",
-      "url": "https://www.jobindex.dk/jobannonce/r14175823",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175837",
-      "title": "1. assistent - Hellerup",
-      "company": "Netto",
-      "location": "2900 Hellerup",
-      "posted_at": "2027-01-01",
-      "deadline": "2027-03-01",
-      "url": "https://www.jobindex.dk/jobannonce/r14175837",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "linkedin",
-      "source_id": "4500694732",
-      "title": "Senior Projektleder - Almennyttigt boligbyggeri, Arkitema",
-      "company": "Arkitema",
-      "location": "Copenhagen, Capital Region of Denmark, Denmark",
-      "posted_at": "2026-12-31",
-      "deadline": null,
-      "url": "https://www.linkedin.com/jobs/view/4500694732",
-      "search_queries": [
-        "sustainability manager"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "linkedin",
-      "source_id": "4492091096",
-      "title": "Microsoft 365 & Modern Workplace Specialist",
-      "company": "European Energy",
-      "location": "Copenhagen, Capital Region of Denmark, Denmark",
-      "posted_at": "2026-12-31",
-      "deadline": null,
-      "url": "https://www.linkedin.com/jobs/view/4492091096",
+      "url": "https://www.linkedin.com/jobs/view/4499731330",
       "search_queries": [
         "climate"
       ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
     },
     {
       "source": "jobindex",
-      "source_id": "r14175773",
-      "title": "Kolding Børnehøjskole søger frivillige undervisere til “Kok Amok”",
-      "company": "Kolding Børnehøjskole",
-      "location": "6000 Kolding",
-      "posted_at": "2026-12-31",
-      "deadline": "2027-02-28",
-      "url": "https://www.jobindex.dk/jobannonce/r14175773",
+      "source_id": "r14176073",
+      "title": "Gastronomisk underviser",
+      "company": "Cheval Blanc Kantiner A/S",
+      "location": "Region Nordjylland",
+      "posted_at": "2027-01-01",
+      "deadline": "2027-03-01",
+      "url": "https://www.jobindex.dk/jobannonce/r14176073",
       "search_queries": [
         "bæredygtighed"
       ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175774",
-      "title": "Frivilligleder til headspace på Rybners Gymnasium",
-      "company": "Headspace v. Det Sociale Netværk",
-      "location": "Esbjerg",
-      "posted_at": "2026-12-31",
-      "deadline": "2027-02-28",
-      "url": "https://www.jobindex.dk/jobannonce/r14175774",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
     },
     {
       "source": "linkedin",
-      "source_id": "4506731703",
-      "title": "Founders Associate",
-      "company": "Rumli",
-      "location": "Copenhagen Municipality, Capital Region of Denmark, Denmark",
-      "posted_at": "2026-12-31",
+      "source_id": "4499151150",
+      "title": "Director, Quality Advisory & Program Management",
+      "company": "NNIT",
+      "location": "Copenhagen, Capital Region of Denmark, Denmark",
+      "posted_at": "2027-01-01",
       "deadline": null,
-      "url": "https://www.linkedin.com/jobs/view/4506731703",
+      "url": "https://www.linkedin.com/jobs/view/4499151150",
       "search_queries": [
-        "circularity"
+        "LCA"
       ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
     },
     {
       "source": "linkedin",
-      "source_id": "4499388052",
-      "title": "Fagprojektleder til konstruktioner",
-      "company": "WSP Danmark",
-      "location": "Taastrup, Capital Region of Denmark, Denmark",
-      "posted_at": "2026-12-31",
+      "source_id": "4492070278",
+      "title": "Digital Marketing Manager, Western Europe",
+      "company": "GRUNDFOS",
+      "location": "Bjerringbro, Central Denmark Region, Denmark",
+      "posted_at": "2027-01-01",
       "deadline": null,
-      "url": "https://www.linkedin.com/jobs/view/4499388052",
+      "url": "https://www.linkedin.com/jobs/view/4492070278",
       "search_queries": [
-        "sustainability manager"
+        "climate"
       ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "linkedin",
-      "source_id": "4498715226",
-      "title": "Engineering and Design Service Manager",
-      "company": "Energinet",
-      "location": "Fredericia, Region of Southern Denmark, Denmark",
-      "posted_at": "2026-12-31",
-      "deadline": null,
-      "url": "https://www.linkedin.com/jobs/view/4498715226",
-      "search_queries": [
-        "sustainability manager"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
     },
     {
       "source": "jobindex",
-      "source_id": "r14175780",
-      "title": "ENERGISK KUNDESUPPORTER SØGES TIL TEXTILIA GROUP A/S CLEANROOM I MARIBO",
-      "company": "Textilia Group A/S",
-      "location": "4930 Maribo",
-      "posted_at": "2026-12-31",
-      "deadline": "2027-02-28",
-      "url": "https://www.jobindex.dk/jobannonce/r14175780",
+      "source_id": "r14176055",
+      "title": "Bliv koordinator i Dansk Flygtningehjælps Kolonihave i Thisted",
+      "company": "Dansk Flygtningehjælp",
+      "location": "7700 Thisted",
+      "posted_at": "2027-01-01",
+      "deadline": "2027-03-01",
+      "url": "https://www.jobindex.dk/jobannonce/r14176055",
       "search_queries": [
         "bæredygtighed"
       ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
     },
     {
       "source": "jobindex",
-      "source_id": "r14175576",
-      "title": "Butiksassistent under 18 år - Næstved",
-      "company": "Netto",
-      "location": "4700 Næstved",
-      "posted_at": "2026-12-31",
-      "deadline": "2027-02-28",
-      "url": "https://www.jobindex.dk/jobannonce/r14175576",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175574",
-      "title": "1. assistent - Skovlunde",
-      "company": "Netto",
-      "location": "2740 Skovlunde",
-      "posted_at": "2026-12-31",
-      "deadline": "2027-02-28",
-      "url": "https://www.jobindex.dk/jobannonce/r14175574",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175582",
-      "title": "1. assistent - Helsingør",
-      "company": "Netto",
-      "location": "3000 Helsingør",
-      "posted_at": "2026-12-31",
-      "deadline": "2027-02-28",
-      "url": "https://www.jobindex.dk/jobannonce/r14175582",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175550",
-      "title": "1. assistent - Aabenraa",
-      "company": "Netto",
-      "location": "6200 Aabenraa",
-      "posted_at": "2026-12-31",
-      "deadline": "2027-02-28",
-      "url": "https://www.jobindex.dk/jobannonce/r14175550",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175088",
-      "title": "Serviceleder til fuldtidsstilling hos ETL Group A/S i Midtjylland",
-      "company": "ETL GROUP A/S",
-      "location": "Aarhus",
-      "posted_at": "2026-12-30",
-      "deadline": "2027-01-30",
-      "url": "https://www.jobindex.dk/jobannonce/r14175088",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175089",
-      "title": "Serviceleder til fuldtidsstilling hos ETL Group A/S i Midt- og Nordjylland",
-      "company": "ETL GROUP A/S",
-      "location": "9500 Hobro",
-      "posted_at": "2026-12-30",
-      "deadline": "2027-01-30",
-      "url": "https://www.jobindex.dk/jobannonce/r14175089",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "h1729597",
-      "title": "Schou søger Lead Category Buyer - Do it Yourself",
-      "company": "SCHOU COMPANY A/S",
-      "location": "Kolding og mulighed for hjemmearbejde",
-      "posted_at": "2026-12-30",
-      "deadline": "ASAP",
-      "url": "https://www.jobindex.dk/jobannonce/h1729597",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175203",
-      "title": "Pædagogmedhjælpere på 37 timer fra 1. februar 2027 - Trinbrættet",
-      "company": "Gladsaxe Kommune",
-      "location": "2860 Søborg",
-      "posted_at": "2026-12-30",
-      "deadline": "2027-01-14",
-      "url": "https://www.jobindex.dk/jobannonce/r14175203",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175162",
-      "title": "Er du fysioterapeut eller studerende med bestået 5. semester",
-      "company": "Rosenlund Plejeboliger",
-      "location": "2860 Søborg",
+      "source_id": "r14175352",
+      "title": "Hatting Ringsted tilbyder spændende arbejdsplads / gode kollegaer",
+      "company": null,
+      "location": "4100 Ringsted",
       "posted_at": "2026-12-30",
       "deadline": "2027-02-27",
-      "url": "https://www.jobindex.dk/jobannonce/r14175162",
+      "url": "https://www.jobindex.dk/jobannonce/r14175352",
       "search_queries": [
-        "bæredygtighed"
+        "klima"
       ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "h1729607",
-      "title": "Dispatcher",
-      "company": "APM Terminals – Aarhus A/S",
-      "location": "Aarhus C",
-      "posted_at": "2026-12-30",
-      "deadline": "2027-01-17",
-      "url": "https://www.jobindex.dk/jobannonce/h1729607",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "h1729598",
-      "title": "Daglig leder med sundhedsfaglig baggrund søges til Trancit Botilbud",
-      "company": "Trancit",
-      "location": "Skanderborg",
-      "posted_at": "2026-12-30",
-      "deadline": "ASAP",
-      "url": "https://www.jobindex.dk/jobannonce/h1729598",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175114",
-      "title": "Butiksassistent under 18 år - Åbyhøj",
-      "company": "Netto",
-      "location": "8230 Åbyhøj",
-      "posted_at": "2026-12-30",
-      "deadline": "2027-02-27",
-      "url": "https://www.jobindex.dk/jobannonce/r14175114",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175098",
-      "title": "Butiksassistent under 18 år - Helsingør",
-      "company": "Netto",
-      "location": "3000 Helsingør",
-      "posted_at": "2026-12-30",
-      "deadline": "2027-02-27",
-      "url": "https://www.jobindex.dk/jobannonce/r14175098",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
-    },
-    {
-      "source": "jobindex",
-      "source_id": "r14175115",
-      "title": "Butiksassistent under 18 år - Grenå",
-      "company": "Netto",
-      "location": "8500 Grenaa",
-      "posted_at": "2026-12-30",
-      "deadline": "2027-02-27",
-      "url": "https://www.jobindex.dk/jobannonce/r14175115",
-      "search_queries": [
-        "bæredygtighed"
-      ],
-      "first_seen_at": "2027-01-01T14:58:36+01:00",
-      "last_seen_at": "2027-01-01T14:58:36+01:00"
+      "first_seen_at": "2027-01-02T13:39:38+01:00",
+      "last_seen_at": "2027-01-02T13:39:38+01:00"
     }
   ]
 }
